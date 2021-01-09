@@ -1,5 +1,5 @@
 # Todo-list Technical Documentation
-1. Introduction
+1. About the todo-list-app
 1. How to use
 1. How it works (technically)
 1. Bugs fixing
