@@ -1,6 +1,6 @@
 # Todo-list Technical Documentation
-1. About the todo-list-app
-1. How to use
+1. [About the todo-list-app](https://github.com/elducati/todo-list-app/wiki/1.-About-the-todo-list-app)
+1. [Usage]
 1. How it works (technically)
 1. Bugs fixing
 1. Adding tests
