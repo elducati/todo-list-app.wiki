@@ -1,5 +1,5 @@
 # Todo-list Technical Documentation
-
+## Link to the WIKI: https://github.com/elducati/todo-list-app/wiki
 ## Table of Content
 1. [About the todo-list-app](https://github.com/elducati/todo-list-app/wiki/1.-About-the-todo-list-app)
 1. [Usage](https://github.com/elducati/todo-list-app/wiki/2.-Usage)
